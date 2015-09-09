@@ -22,7 +22,7 @@ The implementation of a set of specific functions that are collectively called c
 One (type of) component could be registered by multiple objects implementing by different developers.
 
 ### Object
-Object, or exactly the component object, is an implement for a specific component. For C++ or OO languages, a component object is generally implement by one class. Anyone can develop component objects(except for some core components) for a defined component.  
+Object, or exactly the component object, is an implementation for a specific component. For C++ or OO languages, a component object is generally implemented by one class. Anyone can develop component objects(except for some core components) for a defined component.  
 A component object can provide multiple interfaces, or even expose interfaces from other objects to other component users using the aggregation technology.
 
 ### Interface
@@ -38,7 +38,7 @@ NERvGear uses three types of IDs to identify things, and these IDs are defined a
 | Object ID    | ID_O*  |
 | Interface ID | ID_I*  |
 
-Each ID must be unique: Different types of components cannot use a same component ID, objects that implement same (or different) components must have a different object ID, and the same as interface IDs.
+Each ID must be unique: Different types of components cannot use a same component ID, objects that implementing same (or different) components must have a different object ID, and the same as interface IDs.
 
 ### Component ID (Class ID)
 
