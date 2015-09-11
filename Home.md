@@ -61,7 +61,7 @@ Platforms:
 
 Compilers / IDE:
 * Visual Studio 2003(VC7) and above
-* GCC 4.8 and above
+* GCC(with C++ support) 4.7 and above
 
 ## Author
     Joshua (GPBeta)
