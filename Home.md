@@ -1,4 +1,3 @@
-
 # Nerve Gear SDK
 
 ![Logo](wiki/Images/logo.jpg)
