@@ -34,8 +34,9 @@ NERvGear uses three types of IDs to identify things, and these IDs are defined a
 | IDs          | Naming |
 |:------------:|:------:|
 | Component ID | ID_C*  |
-| Object ID    | ID_O*  |
 | Interface ID | ID_I*  |
+| Object ID    | ID_O*  |
+| Plug-in ID   | ID_P*  |
 
 Each ID must be unique: Different types of components cannot use a same component ID, objects that implementing same (or different) components must have a different object ID, and the same as interface IDs.
 
